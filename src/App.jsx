@@ -1,8 +1,8 @@
 import "./App.css";
 import React, { useState } from "react";
-import Menu from "./components/Menu.js";
-import Quiz from "./components/Quiz.js";
-import Terminate from "./components/Terminate.js";
+import Menu from "./components/Menu.jsx";
+import Quiz from "./components/Quiz.jsx";
+import Terminate from "./components/Terminate.jsx";
 import { GameContext } from "./Utils/Context.js";
 
 function App() {
